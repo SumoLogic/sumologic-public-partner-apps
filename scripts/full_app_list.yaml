@@ -206,7 +206,7 @@ apps:
     installable: true
     prevVersions: []
   - name: CircleCI
-    version: 1.0.0
+    version: 1.0.1
     uuid: 906c28e3-3d3c-4d84-9596-90b912299bfd
     relativeFolderPath: CircleCI
     demo_input_mapping:
@@ -215,7 +215,8 @@ apps:
     - input_name: default_scope_value
       input_name_value: Labs/circleci/log_data_source/scope_key
     installable: true
-    prevVersions: []
+    prevVersions:
+    - 1.0.0
   - name: Jamf Protect
     version: 1.0.0
     uuid: 84442058-f0e8-453b-93a4-0e17b43050c1
