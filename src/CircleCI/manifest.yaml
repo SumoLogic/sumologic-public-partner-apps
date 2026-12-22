@@ -1,6 +1,6 @@
 schemaVersion: '2.0'
 name: CircleCI
-version: 1.0.0
+version: 1.0.1
 description: All of your CI/CD analytics for CircleCI jobs.
 author:
   supportUrl: https://support.sumologic.com/
